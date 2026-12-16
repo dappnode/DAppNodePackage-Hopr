@@ -6,7 +6,7 @@ services:
       context: .
       args:
         # see https://console.cloud.google.com/artifacts/docker/hoprassociation/europe-west3/docker-images/hoprd
-        UPSTREAM_VERSION: 5.0.7@sha256:b0f3b2d69dca77a623c48117c61cd16f496a37e64cee911387a59abd68e94060
+        UPSTREAM_VERSION: 5.0.8@sha256:0af2e2f2b4e68d587ef5c93587e316ff3ee852ed9e7d25b54f1874843bbb6749
     ports:
       - "1422:1422/udp"
       - "1422:1422/tcp"
